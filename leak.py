@@ -1,4 +1,4 @@
 # leak.py — Keyhound test file (semua nilai FAKE/random, aman buat tes)
-OPENAI_KEY = "sk-proj-ex6a7rfWY0IPkkjXFfXSbIeChfVrf8004oXYNNj0wT29XJIp"
-GITHUB_TOKEN = "ghp_8cXMbCyXAYTOnNdeXIBWG7TghWUj1uchQHiM"
-AWS_ACCESS_KEY_ID = "AKIAUB49R7EFLXUPVTSY"
+OPENAI_KEY = os.environ["OPENAI_API_KEY"]
+GITHUB_TOKEN = os.environ["GITHUB_TOKEN"]
+AWS_ACCESS_KEY_ID = os.environ["AWS_ACCESS_KEY_ID"]
